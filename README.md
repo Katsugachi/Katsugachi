@@ -30,7 +30,7 @@
 
 ## I’m currently working on ...
 ### Solus Ms (Largest Project To Date)
-An original gaming site with full games and a steam-like UI<br><br>
+An simple gaming site with full games and a steam-like UI<br><br>
 [https://github.com/Katsugachi/Solus-MS](https://github.com/Katsugachi/Solus-MS)<br><br>
 [![Launch](https://img.shields.io/badge/Launch-Solus%20MS%20%E2%86%92-blue?style=for-the-badge)](https://katsugachi.github.io/Solus-MS/)
 ### Contomo
